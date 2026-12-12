@@ -1,0 +1,101 @@
+---
+import Layout from "@layouts/Layout.astro"
+
+import Frontpage from "@components/Frontpage/Frontpage.astro"
+import Landing from "@components/Frontpage/Landing.astro"
+import Further from "@components/Frontpage/Further.astro"
+import Showcase from "@components/Frontpage/Showcase.astro"
+import Blog from "@components/Frontpage/Blog.astro"
+---
+
+<Layout
+	id="frontpage"
+	title="Bonjourr · シンプルでカスタマイズ自在なスタートページ"
+	ogtitle="Bonjourr · シンプルでカスタマイズ自在なスタートページ"
+	desc="Bonjourrは、ブラウザの新しいタブを、iOSに着想を得た美しく軽快なスタートページへと変えます。カスタマイズも自在で、シンプル・高速・洗練されたデザイン。"
+>
+	<Frontpage>
+		<Landing slot="landing">
+			<span slot="subtitle">シンプルなスタートページ</span>
+			<span slot="download">ダウンロード</span>
+			<span slot="online">オンラインで試す</span>
+			<span slot="other">他のブラウザ版をお探しですか？</span>
+		</Landing>
+
+		<Showcase slot="showcase">
+			<span slot="title">シンプルで軽快なスタートページ</span>
+			<p slot="desc">
+				Bonjourrは、ブラウザの新しいタブを、より洗練されたシンプルな空間へと置き換えます。Appleのデザイン言語に着想を得て、見た目の美しさと毎日の心地よい使いやすさを両立したスタートページを作り上げました。
+			</p>
+
+			<span slot="dynamic-title">ダイナミックな背景</span>
+			<p slot="dynamic-desc">
+				Bonjourrでは、Unsplashの膨大な写真の中から人の手で厳選した美しいコレクションを採用しています。昼から夜更けまで、時間帯に合わせて写真の雰囲気も移り変わります。
+			</p>
+
+			<span slot="custom-title">自由なカスタマイズ</span>
+			<p slot="custom-desc">
+				シンプルだからといって、機能が物足りないわけではありません。Bonjourrには豊富なオプションが揃っています。フォントの変更や背景画像の追加、時計のデザインの調整、各種ウィジェットの有効化など、自分好みに思い通りのアレンジを加えられます。
+			</p>
+
+			<span slot="more-title">ほかにも便利な機能</span>
+			<li slot="more-links">クイックリンク</li>
+			<li slot="more-searchbar">検索バー</li>
+			<li slot="more-fonts">カスタムフォント</li>
+			<li slot="more-langs">多言語対応</li>
+			<li slot="more-pomodoro">ポモドーロ</li>
+
+			<li slot="more-darkmode">ダークモード</li>
+			<li slot="more-notes">メモ＆チェックリスト</li>
+			<li slot="more-quotes">名言</li>
+			<li slot="more-css">カスタムCSS</li>
+			<li slot="more-no-ai">生成AI不使用</li>
+		</Showcase>
+
+		<h2 slot="open-title">🔒 オープンソース＆プライバシー重視</h2>
+		<p slot="open-text">
+			Bonjourrは、丁寧なものづくりを愛し、プライバシーが<i>本当に</i>大切だと信じている2人の独立開発者によって作られています。ユーザーの個人データを一切収集したくないという想いから、アカウントの作成やログインは不要で、インストール後すぐに使い始められます。
+		</p>
+
+		<Further slot="further">
+			<span slot="title">さらに詳しく知りたい方へ</span>
+
+			<span slot="contact-title">お問い合わせ</span>
+			<span slot="contact-desc">
+				BlueskyやDiscordにもぜひ遊びに来てください。アイデアを共有したり、開発の最新情報をチェックしたりできます。また、<a
+					style="text-decoration: underline"
+					href="mailto:bonjourr.app@protonmail.com">メール</a
+				>でのご連絡も歓迎しています！
+			</span>
+			<span slot="contact-button-bluesky">Bluesky</span>
+			<span slot="contact-button-discord">Discord</span>
+
+			<span slot="docs-title">ドキュメント</span>
+			<span slot="docs-desc">
+				図解入りのドキュメントで、Bonjourrのあらゆる機能をご確認いただけます。プロジェクトへの貢献方法や、さらに踏み込んだカスタマイズ方法も紹介しています。
+			</span>
+			<span slot="docs-button">ドキュメント</span>
+		</Further>
+
+		<Blog slot="blog" readMoreLabel="続きを読む →">
+			<span slot="blog-title">最新情報</span>
+			<span slot="blog-desc"
+				>Bonjourrの最新ニュースや開発状況、リリースのお知らせをご覧いただけます。</span
+			>
+
+			<span slot="blog-read-all">すべての更新を見る</span>
+		</Blog>
+
+		<h2 slot="donate-title">✨ 寄付のお願い ✨</h2>
+		<p slot="donate-text">
+			Bonjourrは無料で提供しており、皆様のプライバシーを尊重してデータの収集や販売を一切行っていないため、開発・運営を続ける唯一の手段は皆様からのご寄付です。<br /><br />
+
+			いただいたご支援により、Bonjourrの開発により多くの時間を注ぎ、フルタイムで取り組むという私たちの夢を追い続けることができます。お礼として今ご寄付いただくと、来月のBonjourr内にお名前を掲載させていただきます！（<a
+				style="text-decoration: underline"
+				href="/docs/overview#supporters-notification">詳細はこちら</a
+			>）
+		</p>
+
+		<span slot="donate-fiat">Ko-fiで寄付する</span>
+	</Frontpage>
+</Layout>
