@@ -1,0 +1,19 @@
+---
+import Layout from "@layouts/Layout.astro"
+import GoodbyeForm from "@components/Goodbye.astro"
+---
+
+<Layout title={`ブラウザからBonjourrをアンインストールしました`}>
+	<GoodbyeForm>
+		<span slot="title">Bonjourrをご利用いただきありがとうございました。</span>
+		<span slot="desc">
+			ご利用を終了されるのは残念ですが、もしお時間がありましたら、Bonjourrをさらに良くするためのご意見をお聞かせください！😊
+		</span>
+
+		<span slot="label-message">メッセージ</span>
+		<span slot="submit">送信</span>
+
+		<span slot="sent">メッセージを送信しました。ありがとうございます！</span>
+		<span slot="back">ホームに戻る</span>
+	</GoodbyeForm>
+</Layout>
